@@ -45,3 +45,7 @@ A machine signs the snapshot and the timestamp again every day, which is why mos
 [texzel-release](https://github.com/Texzel/texzel-updates) writes and signs these files. Please do not edit them by hand or send a pull request for them, because one changed byte in a signed file fails the check. You can also use the tool to sign a list for your own build of Texzel.
 
 To report a security problem, see the [security page](https://github.com/Texzel/.github/blob/main/SECURITY.md).
+
+## Licence
+
+This list is data, and it is released under [CC0 1.0](LICENSE). Anyone may copy, mirror or reuse it without asking.
